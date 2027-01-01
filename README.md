@@ -1,1 +1,1 @@
-# strawberry-gift-card_1
+# strawberry-gift-card
